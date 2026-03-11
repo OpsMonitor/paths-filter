@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.0.0
+- Update action runtime to Node.js 24 for GitHub Actions compatibility.
+
 ## v3.0.2
 - [Add config parameter for predicate quantifier](https://github.com/dorny/paths-filter/pull/224)
 
